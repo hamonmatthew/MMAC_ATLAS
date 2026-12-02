@@ -1,0 +1,35 @@
+/* MMAC shared interface palette, v0.22. */
+:root{--mmac-maroon:#70002e;--mmac-cream:#efe8d4;--mmac-tan:#dfd1a7;--mmac-silver:#bbdde6;--mmac-ink:#000000;--mmac-muted:#1d3c34}
+body{color:var(--mmac-ink)}
+header{background:var(--mmac-maroon)!important;color:var(--mmac-cream)!important;border-color:var(--mmac-tan)!important}
+header a,header h1,header small{color:var(--mmac-cream)!important}
+body #media-view{background:var(--mmac-ink);color:var(--mmac-cream)}
+body #media-view aside{color-scheme:light;background:var(--mmac-cream)!important;color:var(--mmac-ink)!important;border:1px solid var(--mmac-tan)}
+body #media-view aside :is(h2,h3,h4,a){color:var(--mmac-maroon)!important}
+body #media-view aside :is(p,small,label,.muted){color:var(--mmac-muted)!important}
+body #media-view aside :is(button,select,input:not([type=checkbox])){background:var(--mmac-tan)!important;color:var(--mmac-maroon)!important;border-color:#dfd1a7!important}
+body #media-view aside button.active{background:var(--mmac-maroon)!important;color:var(--mmac-cream)!important}
+body #media-view .media-stage{background:radial-gradient(circle at center,#1d3c34 0%,#000000 78%);color:var(--mmac-cream)}
+body #media-view .axis-legend{background:#000000ed;border-color:var(--mmac-silver)}
+body .atlas-node-options{border-color:var(--mmac-silver);background:var(--mmac-cream);color:var(--mmac-maroon)}
+body .atlas-node-options select{background:var(--mmac-tan);color:var(--mmac-maroon);border-color:var(--mmac-silver)}
+body .atlas-node-options input{accent-color:var(--mmac-maroon)}
+body .atlas-node-options summary{font-weight:650;cursor:pointer}
+
+#media-view details{margin:5px 0;border:1px solid #dfd1a7;border-radius:5px;padding:5px 7px}#media-view summary{cursor:pointer;color:#70002e;font-weight:650}#media-view details button{width:100%}#media-view .media-list details button{padding-left:12px}#media-view .media-detail details p{overflow-wrap:anywhere}
+
+/* v0.24: depth and sidebar contrast */
+body main>.stage,body #movement-view>.stage,body #media-view .media-stage{background:radial-gradient(circle at center,#1d3c34 0%,#000000 78%)!important}
+body :is(main>.side,#movement-view>.side,#media-view aside){--muted:#1d3c34;--atlas-side-muted:#1d3c34;--atlas-silver:#1d3c34;--text:#000000}
+body :is(main>.side,#movement-view>.side,#media-view aside) :is(p,span,small,label,summary,li,div):not(button *):not(a *){color:#1d3c34!important}
+body :is(main>.side,#movement-view>.side,#media-view aside) :is(h2,h3,h4,a,summary){color:#70002e!important}
+body :is(main>.side,#movement-view>.side,#media-view aside) :is(button.active,button.on,button[aria-pressed=true]) *{color:#efe8d4!important}
+.mmac-axis-key{position:absolute;bottom:38px;left:12px;max-width:calc(100% - 24px);padding:7px 10px;background:#000000;border:1px solid #dfd1a7;border-radius:6px;font:11px/1.5 system-ui;pointer-events:none;z-index:3}
+
+/* v0.25: compact sidebar typography, shared across all map modes. */
+body :is(main>.side,#movement-view>.side,#media-view aside){font-size:11px!important;line-height:1.45}
+body :is(main>.side,#movement-view>.side,#media-view aside) :is(h2,h3,h4,summary){font-size:12px!important;line-height:1.4}
+body :is(main>.side,#movement-view>.side,#media-view aside) :is(button,label,select,input:not([type=range]):not([type=checkbox]),a,p,li,.muted,.mv-meta,.atlas-export-controls span){font-size:11px!important;line-height:1.4}
+body :is(main>.side,#movement-view>.side,#media-view aside) small{font-size:10px!important}
+body :is(main>.side,#movement-view>.side,#media-view aside) .atlas-disclosure>summary{padding:8px 10px}
+@media(max-width:850px){body :is(main>.side,#movement-view>.side,#media-view aside) :is(input[type=search],input[type=text],select){font-size:16px!important}}
