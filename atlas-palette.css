@@ -9,7 +9,7 @@ body #media-view aside :is(h2,h3,h4,a){color:var(--mmac-maroon)!important}
 body #media-view aside :is(p,small,label,.muted){color:var(--mmac-muted)!important}
 body #media-view aside :is(button,select,input:not([type=checkbox])){background:var(--mmac-tan)!important;color:var(--mmac-maroon)!important;border-color:#dfd1a7!important}
 body #media-view aside button.active{background:var(--mmac-maroon)!important;color:var(--mmac-cream)!important}
-body #media-view .media-stage{background:radial-gradient(circle at center,#1d3c34 0%,#000000 78%);color:var(--mmac-cream)}
+body #media-view .media-stage{background:radial-gradient(circle at center,#70002e 0%,#000000 78%);color:var(--mmac-cream)}
 body #media-view .axis-legend{background:#000000ed;border-color:var(--mmac-silver)}
 body .atlas-node-options{border-color:var(--mmac-silver);background:var(--mmac-cream);color:var(--mmac-maroon)}
 body .atlas-node-options select{background:var(--mmac-tan);color:var(--mmac-maroon);border-color:var(--mmac-silver)}
@@ -19,7 +19,7 @@ body .atlas-node-options summary{font-weight:650;cursor:pointer}
 #media-view details{margin:5px 0;border:1px solid #dfd1a7;border-radius:5px;padding:5px 7px}#media-view summary{cursor:pointer;color:#70002e;font-weight:650}#media-view details button{width:100%}#media-view .media-list details button{padding-left:12px}#media-view .media-detail details p{overflow-wrap:anywhere}
 
 /* v0.24: depth and sidebar contrast */
-body main>.stage,body #movement-view>.stage,body #media-view .media-stage{background:radial-gradient(circle at center,#1d3c34 0%,#000000 78%)!important}
+body main>.stage,body #movement-view>.stage,body #media-view .media-stage{background:radial-gradient(circle at center,#70002e 0%,#000000 78%)!important}
 body :is(main>.side,#movement-view>.side,#media-view aside){--muted:#1d3c34;--atlas-side-muted:#1d3c34;--atlas-silver:#1d3c34;--text:#000000}
 body :is(main>.side,#movement-view>.side,#media-view aside) :is(p,span,small,label,summary,li,div):not(button *):not(a *){color:#1d3c34!important}
 body :is(main>.side,#movement-view>.side,#media-view aside) :is(h2,h3,h4,a,summary){color:#70002e!important}
@@ -33,3 +33,20 @@ body :is(main>.side,#movement-view>.side,#media-view aside) :is(button,label,sel
 body :is(main>.side,#movement-view>.side,#media-view aside) small{font-size:10px!important}
 body :is(main>.side,#movement-view>.side,#media-view aside) .atlas-disclosure>summary{padding:8px 10px}
 @media(max-width:850px){body :is(main>.side,#movement-view>.side,#media-view aside) :is(input[type=search],input[type=text],select){font-size:16px!important}}
+
+/* v0.26 Heritage — consistent header and constellation palette. */
+header .um-brand-logo{display:inline-flex;align-items:center;flex:0 0 auto;padding:0 12px 0 0;border-right:1px solid #dfd1a7;text-decoration:none;line-height:0}
+header .um-brand-logo img{display:block;width:144px;height:36px;object-fit:contain;object-position:left center;max-width:100%}
+header .at-mode button{background:#70002e!important;color:#efe8d4!important;border-color:#dfd1a7!important}
+header .at-mode button:is(.active,[aria-pressed=true]){background:#efe8d4!important;color:#70002e!important}
+body :is(main>.side,#movement-view>.side,#media-view aside){background:#efe8d4!important;color:#70002e!important;color-scheme:light;--text:#70002e;--muted:#1d3c34;--atlas-side-text:#70002e;--atlas-side-bg:#efe8d4}
+body :is(main>.side,#movement-view>.side,#media-view aside) :is(input[type=search],input[type=text],select,textarea){background:#dfd1a7!important;color:#70002e!important;border-color:#70002e!important}
+body :is(main>.side,#movement-view>.side,#media-view aside) :is(input[type=range],input[type=checkbox]){accent-color:#70002e}
+body :is(main>.side,#movement-view>.side,#media-view aside) :is(.tag,.profile-name,.connection strong){color:#70002e!important}
+.relationship-header{display:flex;align-items:center;flex-wrap:wrap;gap:16px;padding:14px 22px}.relationship-header h1{font-size:18px;margin:0}.relationship-content{padding:24px}
+@media(max-width:850px){header .um-brand-logo{padding-right:7px}header .um-brand-logo img{width:100px;height:25px}header h1{margin-right:0!important}}
+/* v0.27 logo fallback and local asset support */
+header .um-brand-logo [hidden]{display:none!important}
+header .um-brand-logo .um-logo-fallback{display:block;color:#fff!important;font:600 10px/1.1 Georgia,serif;letter-spacing:1px;white-space:nowrap;text-align:left}
+header .um-brand-logo .um-logo-fallback strong{font-size:19px;letter-spacing:1.4px}
+header .um-brand-logo img{filter:brightness(0) invert(1);}

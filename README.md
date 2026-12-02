@@ -66,3 +66,9 @@ Collection hub and radial connections in Media and Movement family overview; cir
 
 ### v0.25
 Compact shared sidebar typography: 12px menu headings, 11px menu text, 10px secondary notes. Mobile input sizes retained. No data or map rendering changes.
+
+## v0.26 — Heritage
+Shared maroon-to-black radial maps, Wheat sidebars, Tan controls, Glacier Sky nodes. UM 2013 wordmark linked directly from Wikimedia Commons (network required): https://upload.wikimedia.org/wikipedia/commons/3/3d/University_of_Montana_logo_%282013%29.svg. Source: https://commons.wikimedia.org/wiki/File:University_of_Montana_logo_(2013).svg. Prototype branding is subject to university trademark/brand approval. No collection data changes.
+
+## v0.27
+Logo loads locally first, then Wikimedia, with a visible text fallback. Run `bash install-logo.command` to download the original SVG locally. The SVG could not be fetched in the build environment.
